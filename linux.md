@@ -5,6 +5,10 @@ show display manager
 ```sh
 cat /etc/X11/default-display-manager
 ```
+```
+sudo add-apt-repository ppa:mmstick76/alacritty
+apt install alacritty
+```
 
 ## gnome things
 ```
