@@ -5,3 +5,10 @@ show display manager
 ```sh
 cat /etc/X11/default-display-manager
 ```
+
+## gnome things
+```
+gsettings set org.gnome.desktop.peripherals.keyboard delay 180
+gsettings set org.gnome.desktop.peripherals.keyboard repeat-interval 30
+
+```
