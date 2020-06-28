@@ -16,3 +16,5 @@ gsettings set org.gnome.desktop.peripherals.keyboard delay 180
 gsettings set org.gnome.desktop.peripherals.keyboard repeat-interval 30
 
 ```
+
+swap super and alt https://unix.stackexchange.com/questions/86933/swap-alt-and-super
