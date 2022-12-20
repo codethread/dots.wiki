@@ -10,3 +10,6 @@ remap the weird key `~/Library/KeyBindings/DefaultKeyBinding.dict`
 
 ## magnet
 ![image](https://user-images.githubusercontent.com/10004500/208634398-ce1b003e-0891-4941-897d-16e37f12db58.png)
+
+## macos
+![image](https://user-images.githubusercontent.com/10004500/208634637-436a7561-bb5e-44d3-9d85-11b521286628.png)
