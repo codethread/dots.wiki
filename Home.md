@@ -1,1 +1,1 @@
-Just a collection of things that dont' really live elsewhere
+Just a collection of things that don't really live elsewhere
