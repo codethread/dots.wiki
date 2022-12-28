@@ -50,30 +50,6 @@ Download [homebrew](https://brew.sh/)
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-This is a package manager for mac, and stores executables in `brew --prefix`
-
-```sh
-# check where brew is installed to and replace `/opt/homebrew` accordingly
-# add various envs without clobbering PATH
-mkdir -p ~/config/cold-brew
-/opt/homebrew/bin/brew shellenv | sed 's/export PATH.*//' > ~/.config/cold-brew/shellenv
-
-# update PATH
-~/PersonalConfigs/.local/bin/envy
-
-# this takes a long time, so grab a ☕️
-brew bundle
-
-# link directories
-dotty setup
-
-# update PATH
-envy
-
-# Reboot
-# if Alfred already ran `clear Application cache` in advanced
-```
-
 # Anitbody (zsh plugin manager)
 
 _Important to have run `brew` above (or whatever package manager) to
