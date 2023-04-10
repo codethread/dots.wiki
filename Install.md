@@ -67,5 +67,5 @@ Unless on work machine and not using plugins
 
 ```sh
 rm -rf ~/.logseq
-ln -s ~/Dropbox/logseq-settings .logseq
+ln -s ~/Library/Mobile\ Documents/com\~apple\~CloudDocs/logseq-settings ~/.logseq
 ```
