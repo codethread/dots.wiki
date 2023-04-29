@@ -16,6 +16,7 @@ remap the weird key `~/Library/KeyBindings/DefaultKeyBinding.dict`
 
 ## dump sound issue
 https://developer.apple.com/forums/thread/132423?page=15
+maybe https://github.com/bitgapp/eqMac
 ```
 cd /Library/Preferences/Audio
 sudo rm com.apple.audio.*
