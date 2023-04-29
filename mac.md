@@ -13,3 +13,10 @@ remap the weird key `~/Library/KeyBindings/DefaultKeyBinding.dict`
 
 ## macos
 ![image](https://user-images.githubusercontent.com/10004500/208634637-436a7561-bb5e-44d3-9d85-11b521286628.png)
+
+## dump sound issue
+https://developer.apple.com/forums/thread/132423?page=15
+```
+cd /Library/Preferences/Audio
+sudo rm com.apple.audio.*
+```
