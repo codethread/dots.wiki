@@ -41,31 +41,17 @@ pbcopy < ~/.ssh/id_rsa.pub
 
 upload to github
 
-# brew
+# Fonts
 
-Download [homebrew](https://brew.sh/)
-**command as of Dec 2022**
+grab the archive from https://github.com/ToxicFrog/Ligaturizer/releases/latest. If needed there is also [font patcher](https://github.com/ryanoasis/nerd-fonts#font-patcher).
 
+## font patching
+
+1. download the font and install (as a user, not to root) this puts fonts in `~/Library/Fonts`
+1. download the [font patcher archive](https://github.com/ryanoasis/nerd-fonts/releases/latest/download/FontPatcher.zip)
+1. `brew install fontforge`
+1.
 ```sh
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-
-# Anitbody (zsh plugin manager)
-
-_Important to have run `brew` above (or whatever package manager) to
-ensure `dotty` is installed_
-
-```sh
-# run antiup to set up plugins
-antiup
-```
-
-# Logseq notes
-
-Once installed and setup, symlink the settings from dropbox
-Unless on work machine and not using plugins
-
-```sh
-rm -rf ~/.logseq
-ln -s ~/Library/Mobile\ Documents/com\~apple\~CloudDocs/logseq-settings ~/.logseq
+cd ~/Downloads/FontPatcher
+fontforge --script ./font-patcher --complete ~/Library/Fonts/SF-Mono-Regular.otf
 ```
