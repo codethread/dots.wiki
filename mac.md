@@ -1,3 +1,7 @@
+# MacOS
+
+Can steal cool stuff from [nix-darwin](https://daiderd.com/nix-darwin/manual/index.html) to make config more declarative
+
 ## keymaps
 https://www.kaufmann.no/roland/dvorak/macosx.html
 
